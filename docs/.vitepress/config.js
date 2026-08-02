@@ -12,11 +12,8 @@ export default defineConfig({
 
     sidebar: [
       {
-        text: "Introduction",
-        items: [{ text: "Getting Started", link: "/getting-started" }],
-      },
-      {
         text: "Resources",
+        link: "/resources",
         items: [
           { text: "Gaming", link: "/gaming" },
           { text: "Streaming", link: "/streaming" },
