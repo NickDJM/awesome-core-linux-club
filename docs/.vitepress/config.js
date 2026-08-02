@@ -5,6 +5,7 @@ export default defineConfig({
   title: "Awesome CORE Linux Club",
   description:
     "A repository to keep useful resources, links, and alternatives to programs for people swapping to Linux.",
+  base: "/awesome-core-linux-club/",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [{ text: "Home", link: "/" }],
