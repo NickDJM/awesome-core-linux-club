@@ -16,6 +16,7 @@ export default defineConfig({
         link: "/resources",
         items: [
           { text: "Gaming", link: "/gaming" },
+          { text: "General", link: "/general" },
           { text: "Streaming", link: "/streaming" },
         ],
       },
@@ -27,5 +28,9 @@ export default defineConfig({
         link: "https://github.com/NickDJM/awesome-core-linux-club",
       },
     ],
+
+    search: {
+      provider: "local",
+    },
   },
 });
